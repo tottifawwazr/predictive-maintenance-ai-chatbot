@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+requests
+sentence-transformers
+langchain
+langchain-ollama
+python-dotenv
+sqlalchemy
+psycopg2-binary
